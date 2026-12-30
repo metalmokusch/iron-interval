@@ -1,38 +1,64 @@
 // !$*UTF8*$!
 {
 	archiveVersion = 1;
-	classes = {};
+	classes = {
+	};
 	objectVersion = 56;
 	objects = {
-		A00000000000000000000001 /* Project object */ = {
-			isa = PBXProject;
-			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastUpgradeCheck = 2730;
-				TargetAttributes = {
-					A00000000000000000000008 = { CreatedOnToolsVersion = 27.3; };
-					A00000000000000000000009 = { CreatedOnToolsVersion = 27.3; };
-				};
-			};
-			buildConfigurationList = A00000000000000000000010;
-			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = en;
-			hasScannedForEncodings = 0;
-			knownRegions = (en, Base);
-			mainGroup = A00000000000000000000002;
-			productRefGroup = A00000000000000000000003;
-			projectDirPath = "";
-			projectRoot = "";
-			targets = (
-				A00000000000000000000008,
-				A00000000000000000000009,
-			);
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000021 /* KettlebellIntervalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000B /* KettlebellIntervalApp.swift */; };
+		A00000000000000000000022 /* WorkoutTimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000C /* WorkoutTimerModel.swift */; };
+		A00000000000000000000023 /* WorkoutTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000D /* WorkoutTimerView.swift */; };
+		A00000000000000000000024 /* WorkoutTimerModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000E /* WorkoutTimerModelTests.swift */; };
+		A00000000000000000000027 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000025 /* PrivacyInfo.xcprivacy */; };
+		A00000000000000000000028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000026 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A0000000000000000000001B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000008;
+			remoteInfo = KettlebellInterval;
 		};
-		A00000000000000000000002 /* Main group */ = {
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000006 /* KettlebellInterval.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KettlebellInterval.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000007 /* KettlebellIntervalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KettlebellIntervalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0000000000000000000000B /* KettlebellIntervalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KettlebellIntervalApp.swift; sourceTree = "<group>"; };
+		A0000000000000000000000C /* WorkoutTimerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTimerModel.swift; sourceTree = "<group>"; };
+		A0000000000000000000000D /* WorkoutTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTimerView.swift; sourceTree = "<group>"; };
+		A0000000000000000000000E /* WorkoutTimerModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTimerModelTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000025 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A00000000000000000000026 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000017 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000002 = {
 			isa = PBXGroup;
 			children = (
-				A00000000000000000000004 /* App */,
-				A00000000000000000000005 /* Tests */,
+				A00000000000000000000004 /* KettlebellInterval */,
+				A00000000000000000000005 /* KettlebellIntervalTests */,
 				A00000000000000000000003 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -46,7 +72,7 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		A00000000000000000000004 /* App */ = {
+		A00000000000000000000004 /* KettlebellInterval */ = {
 			isa = PBXGroup;
 			children = (
 				A0000000000000000000000B /* KettlebellIntervalApp.swift */,
@@ -58,7 +84,7 @@
 			path = KettlebellInterval;
 			sourceTree = "<group>";
 		};
-		A00000000000000000000005 /* Tests */ = {
+		A00000000000000000000005 /* KettlebellIntervalTests */ = {
 			isa = PBXGroup;
 			children = (
 				A0000000000000000000000E /* WorkoutTimerModelTests.swift */,
@@ -66,101 +92,101 @@
 			path = KettlebellIntervalTests;
 			sourceTree = "<group>";
 		};
-		A00000000000000000000006 /* KettlebellInterval.app */ = {
-			isa = PBXFileReference;
-			explicitFileType = wrapper.application;
-			includeInIndex = 0;
-			path = KettlebellInterval.app;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		A00000000000000000000007 /* KettlebellIntervalTests.xctest */ = {
-			isa = PBXFileReference;
-			explicitFileType = wrapper.cfbundle;
-			includeInIndex = 0;
-			path = KettlebellIntervalTests.xctest;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		A0000000000000000000000B /* KettlebellIntervalApp.swift */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = KettlebellIntervalApp.swift;
-			sourceTree = "<group>";
-		};
-		A0000000000000000000000C /* WorkoutTimerModel.swift */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = WorkoutTimerModel.swift;
-			sourceTree = "<group>";
-		};
-		A0000000000000000000000D /* WorkoutTimerView.swift */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = WorkoutTimerView.swift;
-			sourceTree = "<group>";
-		};
-		A0000000000000000000000E /* WorkoutTimerModelTests.swift */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = WorkoutTimerModelTests.swift;
-			sourceTree = "<group>";
-		};
-		A00000000000000000000025 /* PrivacyInfo.xcprivacy */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = text.xml;
-			path = PrivacyInfo.xcprivacy;
-			sourceTree = "<group>";
-		};
-		A00000000000000000000026 /* Assets.xcassets */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = folder.assetcatalog;
-			path = Assets.xcassets;
-			sourceTree = "<group>";
-		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
 		A00000000000000000000008 /* KettlebellInterval */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A00000000000000000000013;
+			buildConfigurationList = A00000000000000000000013 /* Build configuration list for PBXNativeTarget "KettlebellInterval" */;
 			buildPhases = (
 				A00000000000000000000015 /* Sources */,
 				A00000000000000000000017 /* Frameworks */,
 				A00000000000000000000019 /* Resources */,
 			);
-			buildRules = ();
-			dependencies = ();
+			buildRules = (
+			);
+			dependencies = (
+			);
 			name = KettlebellInterval;
 			productName = KettlebellInterval;
-			productReference = A00000000000000000000006;
+			productReference = A00000000000000000000006 /* KettlebellInterval.app */;
 			productType = "com.apple.product-type.application";
 		};
 		A00000000000000000000009 /* KettlebellIntervalTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A00000000000000000000014;
+			buildConfigurationList = A00000000000000000000014 /* Build configuration list for PBXNativeTarget "KettlebellIntervalTests" */;
 			buildPhases = (
 				A00000000000000000000016 /* Sources */,
 				A00000000000000000000018 /* Frameworks */,
 				A0000000000000000000001A /* Resources */,
 			);
-			buildRules = ();
+			buildRules = (
+			);
 			dependencies = (
 				A0000000000000000000001C /* PBXTargetDependency */,
 			);
 			name = KettlebellIntervalTests;
 			productName = KettlebellIntervalTests;
-			productReference = A00000000000000000000007;
+			productReference = A00000000000000000000007 /* KettlebellIntervalTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		A0000000000000000000001B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = A00000000000000000000001;
-			proxyType = 1;
-			remoteGlobalIDString = A00000000000000000000008;
-			remoteInfo = KettlebellInterval;
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					A00000000000000000000008 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					A00000000000000000000009 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000010 /* Build configuration list for PBXProject "KettlebellInterval" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000002;
+			productRefGroup = A00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000008 /* KettlebellInterval */,
+				A00000000000000000000009 /* KettlebellIntervalTests */,
+			);
 		};
-		A0000000000000000000001C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = A00000000000000000000008;
-			targetProxy = A0000000000000000000001B;
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000019 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000027 /* PrivacyInfo.xcprivacy in Resources */,
+				A00000000000000000000028 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A00000000000000000000015 /* App Sources */ = {
+		A0000000000000000000001A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000015 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -170,7 +196,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A00000000000000000000016 /* Test Sources */ = {
+		A00000000000000000000016 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -178,61 +204,18 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A00000000000000000000017 /* App Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = ();
-			runOnlyForDeploymentPostprocessing = 0;
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A0000000000000000000001C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00000000000000000000008 /* KettlebellInterval */;
+			targetProxy = A0000000000000000000001B /* PBXContainerItemProxy */;
 		};
-		A00000000000000000000018 /* Test Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = ();
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		A00000000000000000000019 /* App Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				A00000000000000000000027 /* PrivacyInfo.xcprivacy in Resources */,
-				A00000000000000000000028 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		A0000000000000000000001A /* Test Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = ();
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		A00000000000000000000010 /* Project Configurations */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				A00000000000000000000030,
-				A00000000000000000000031,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		A00000000000000000000013 /* App Configurations */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				A00000000000000000000032,
-				A00000000000000000000033,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		A00000000000000000000014 /* Test Configurations */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				A00000000000000000000034,
-				A00000000000000000000035,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		A00000000000000000000030 /* Project Debug */ = {
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000030 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -244,7 +227,7 @@
 			};
 			name = Debug;
 		};
-		A00000000000000000000031 /* Project Release */ = {
+		A00000000000000000000031 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -256,15 +239,16 @@
 			};
 			name = Release;
 		};
-		A00000000000000000000032 /* App Debug */ = {
+		A00000000000000000000032 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Iron Interval";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				DEVELOPMENT_TEAM = PH53TR2U7G;
 				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Iron Interval";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.luhalyadam.KettlebellInterval;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -274,10 +258,11 @@
 			};
 			name = Debug;
 		};
-		A00000000000000000000033 /* App Release */ = {
+		A00000000000000000000033 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = PH53TR2U7G;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Iron Interval";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -291,7 +276,7 @@
 			};
 			name = Release;
 		};
-		A00000000000000000000034 /* Tests Debug */ = {
+		A00000000000000000000034 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -305,7 +290,7 @@
 			};
 			name = Debug;
 		};
-		A00000000000000000000035 /* Tests Release */ = {
+		A00000000000000000000035 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -319,12 +304,37 @@
 			};
 			name = Release;
 		};
-		A00000000000000000000021 /* KettlebellIntervalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000B; };
-		A00000000000000000000022 /* WorkoutTimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000C; };
-		A00000000000000000000023 /* WorkoutTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000D; };
-		A00000000000000000000024 /* WorkoutTimerModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000E; };
-		A00000000000000000000027 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000025; };
-		A00000000000000000000028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000026; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000010 /* Build configuration list for PBXProject "KettlebellInterval" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000030 /* Debug */,
+				A00000000000000000000031 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000013 /* Build configuration list for PBXNativeTarget "KettlebellInterval" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000032 /* Debug */,
+				A00000000000000000000033 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000014 /* Build configuration list for PBXNativeTarget "KettlebellIntervalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000034 /* Debug */,
+				A00000000000000000000035 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
 	};
-	rootObject = A00000000000000000000001;
+	rootObject = A00000000000000000000001 /* Project object */;
 }
