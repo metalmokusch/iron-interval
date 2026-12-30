@@ -1,0 +1,20 @@
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# Xcode archives and signing material
+*.xcarchive/
+*.ipa
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.certSigningRequest
+
+# Swift Package Manager
+.build/
+.swiftpm/
