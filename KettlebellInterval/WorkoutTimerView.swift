@@ -239,17 +239,25 @@ struct WorkoutTimerView: View {
             .padding(.top, 24)
 
             ZStack {
-                Circle()
-                    .stroke(ForgePalette.steel.opacity(0.12), lineWidth: 8)
-                Circle()
-                    .trim(from: 0, to: ringProgress)
-                    .stroke(
-                        AngularGradient(colors: [phaseColor.opacity(0.35), phaseColor, ForgePalette.steel],
-                                        center: .center, startAngle: .degrees(0), endAngle: .degrees(300)),
-                        style: StrokeStyle(lineWidth: 8, lineCap: .round)
-                    )
-                    .rotationEffect(.degrees(-90))
-                    .animation(reduceMotion ? nil : .easeInOut(duration: 0.25), value: model.remainingSeconds)
+                ZStack {
+                    Circle()
+                        .stroke(ForgePalette.steel.opacity(0.12), lineWidth: 8)
+                    Circle()
+                        .trim(from: 0, to: ringProgress)
+                        .stroke(
+                            AngularGradient(colors: [phaseColor.opacity(0.35), phaseColor, ForgePalette.steel],
+                                            center: .center, startAngle: .degrees(0), endAngle: .degrees(300)),
+                            style: StrokeStyle(lineWidth: 8, lineCap: .round)
+                        )
+                        .rotationEffect(.degrees(-90))
+                        .animation(reduceMotion ? nil : .easeInOut(duration: 0.25), value: model.remainingSeconds)
+                }
+                .scaleEffect(model.phase == .work && !reduceMotion ? 1.025 : 1)
+                .animation(
+                    reduceMotion ? nil : .easeInOut(duration: 0.8).repeatForever(autoreverses: true),
+                    value: model.phase
+                )
+
                 VStack(spacing: 9) {
                     Text(model.phase.title)
                         .font(.custom("AvenirNextCondensed-DemiBold", size: 17, relativeTo: .headline))
@@ -270,11 +278,6 @@ struct WorkoutTimerView: View {
             }
             .frame(width: 270, height: 270)
             .padding(.vertical, 10)
-            .scaleEffect(model.phase == .work && !reduceMotion ? 1.025 : 1)
-            .animation(
-                reduceMotion ? nil : .easeInOut(duration: 0.8).repeatForever(autoreverses: true),
-                value: model.phase
-            )
 
             if model.phase == .complete {
                 Text("EFFORT EARNED.")
